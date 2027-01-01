@@ -1,13 +1,13 @@
 {
-  "version": "0.2.0",
-  "versionCode": 200,
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.0.zip",
+  "version": "0.2.1",
+  "versionCode": 201,
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.1.zip",
   "downloadMirrors": [
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.0.zip",
-    "https://raw.githubusercontent.com/anransu983-sketch/ranbox/main/ranbox-next/releases/ranbox-next-0.2.0.zip"
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.1.zip",
+    "https://raw.githubusercontent.com/anransu983-sketch/ranbox/main/ranbox-next/releases/ranbox-next-0.2.1.zip"
   ],
-  "sha256": "1174f55d8dc0e29898450ee40863d2585a627ddf2315b96ed8d717ceb84d16c6",
-  "size": 3698381,
-  "notes": "第二阶段全借鉴：Steam 商店搜索添加、安装规则组编辑与分享、N网浏览筛选分页、7z/rar 导入、模组标记备注、备份存档/还原环境、整合包带规则说明、AI 助手（自备 Key 对话/汉化/冲突分析）、视频背景皮肤、修改器与小屋、应用内更新、完整日志页。v0.1.1 无自更新需手动换本版一次，之后应用内更新。",
-  "publishedAt": "2027-01-01"
+  "sha256": "b77ca93fa95158bf3a5fe1009582f08b48a926476e8472c5018d74e0a909ccc6",
+  "size": 3761901,
+  "notes": "审计修复版：压缩包统一安全校验、本地 CSRF 防护、nxm 到达先确认才下载、规则/整合包导入 diff 确认且禁写可执行文件、自更新清单白名单与大小上限、发布版 env 钩子失效；下载上限/停滞超时/镜像重试、队列状态机、配置损坏走备份恢复；AI 对话发送、确认弹窗、请求超时、401 横幅、轮询不冲输入等界面修复；删除内嵌示例数据。包内只有程序本体+使用说明，无模组、无云端社区。未经 Windows 真机验证。",
+  "publishedAt": "2027-01-02"
 }
