@@ -1,10 +1,10 @@
 {
   "version": "0.1.32",
   "versionCode": 132,
-  "downloadUrl": "https://raw.githubusercontent.com/anransu983-sketch/ranbox/main/releases/ranbox-mod-manager-0.1.32.zip",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/releases/ranbox-mod-manager-0.1.32.zip",
   "downloadMirrors": [
-    "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/releases/ranbox-mod-manager-0.1.32.zip",
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/releases/ranbox-mod-manager-0.1.32.zip"
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/releases/ranbox-mod-manager-0.1.32.zip",
+    "https://raw.githubusercontent.com/anransu983-sketch/ranbox/main/releases/ranbox-mod-manager-0.1.32.zip"
   ],
   "sha256": "3b19f15b3224f19a2832a4314d29d1a1e3ce0276c1987c1dc8a693668860cc34",
   "size": 3891621,
