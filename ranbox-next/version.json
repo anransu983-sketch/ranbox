@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "versionCode": 200,
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.0.zip",
+  "downloadMirrors": [
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.0.zip",
+    "https://raw.githubusercontent.com/anransu983-sketch/ranbox/main/ranbox-next/releases/ranbox-next-0.2.0.zip"
+  ],
+  "sha256": "1174f55d8dc0e29898450ee40863d2585a627ddf2315b96ed8d717ceb84d16c6",
+  "size": 3698381,
+  "notes": "第二阶段全借鉴：Steam 商店搜索添加、安装规则组编辑与分享、N网浏览筛选分页、7z/rar 导入、模组标记备注、备份存档/还原环境、整合包带规则说明、AI 助手（自备 Key 对话/汉化/冲突分析）、视频背景皮肤、修改器与小屋、应用内更新、完整日志页。v0.1.1 无自更新需手动换本版一次，之后应用内更新。",
+  "publishedAt": "2027-01-01"
+}
