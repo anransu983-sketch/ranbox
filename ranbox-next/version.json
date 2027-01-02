@@ -3,7 +3,7 @@
   "versionCode": 203,
   "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.3.zip",
   "downloadMirrors": [
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.3.zip"
+    "https://raw.githubusercontent.com/anransu983-sketch/ranbox/main/ranbox-next/releases/ranbox-next-0.2.3.zip"
   ],
   "sha256": "29982d021c89556e8141bad3a84110e8c449184e6326d3875d2b2006a3791126",
   "size": 3832959,
