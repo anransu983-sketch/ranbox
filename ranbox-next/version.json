@@ -1,13 +1,113 @@
 {
-  "version": "0.2.1",
-  "versionCode": 201,
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.1.zip",
+  "version": "0.2.3",
+  "versionCode": 203,
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.3.zip",
   "downloadMirrors": [
-    "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.1.zip",
-    "https://raw.githubusercontent.com/anransu983-sketch/ranbox/main/ranbox-next/releases/ranbox-next-0.2.1.zip"
+    "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-0.2.3.zip"
   ],
-  "sha256": "b77ca93fa95158bf3a5fe1009582f08b48a926476e8472c5018d74e0a909ccc6",
-  "size": 3761901,
-  "notes": "审计修复版：压缩包统一安全校验、本地 CSRF 防护、nxm 到达先确认才下载、规则/整合包导入 diff 确认且禁写可执行文件、自更新清单白名单与大小上限、发布版 env 钩子失效；下载上限/停滞超时/镜像重试、队列状态机、配置损坏走备份恢复；AI 对话发送、确认弹窗、请求超时、401 横幅、轮询不冲输入等界面修复；删除内嵌示例数据。包内只有程序本体+使用说明，无模组、无云端社区。未经 Windows 真机验证。",
-  "publishedAt": "2027-01-02"
+  "sha256": "29982d021c89556e8141bad3a84110e8c449184e6326d3875d2b2006a3791126",
+  "size": 3832959,
+  "notes": "v0.2.3：自更新兼容 Electron 多文件版（内嵌浏览器版更新只换核心/壳界面文件，运行时大版本变化才全量更新）；单文件版可在设置里一键迁移到内嵌浏览器版（自动下载校验、数据共用、nxm 改指向新版、旧版保留可回退）；修复 gcore 镜像域名白名单。未经 Windows 真机验证。",
+  "publishedAt": "2027-01-02T02:05:50Z",
+  "format": 2,
+  "packages": {
+    "core": {
+      "version": "0.2.3",
+      "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-core-0.2.3.zip",
+      "sha256": "7a6e819e679bd0af301293251bdd0ba8234bdad4cef4662816d3804105e6a8ad",
+      "size": 3831815,
+      "downloadMirrors": [
+        "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-core-0.2.3.zip"
+      ]
+    },
+    "shellApp": {
+      "version": "0.2.3",
+      "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-shellApp-0.2.3.zip",
+      "sha256": "710b33ddd7f6a6b377b9a9b6c6bf27f3bb6cc6dd304ea901fee3e023e9b3e2a7",
+      "size": 9937,
+      "downloadMirrors": [
+        "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/ranbox-next-shellApp-0.2.3.zip"
+      ]
+    },
+    "electronFull": {
+      "version": "0.2.3",
+      "electronVersion": "45.8.3",
+      "sha256": "08fa4e7a61f46ff0bf9efa8ca26738ac40fe7d63ae89dc0a32e057cf124d60ba",
+      "size": 162516046,
+      "parts": [
+        {
+          "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part001",
+          "sha256": "bf9e89d57b4bdb9e45c9345bea68dda9d7dbeb54724550d30d807a82e687aca2",
+          "size": 19922944,
+          "downloadMirrors": [
+            "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part001"
+          ]
+        },
+        {
+          "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part002",
+          "sha256": "8809474a44c0065e3d397962de8f61408121134c1c39e46ed7333d58391c4f72",
+          "size": 19922944,
+          "downloadMirrors": [
+            "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part002"
+          ]
+        },
+        {
+          "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part003",
+          "sha256": "f36e8dda9b7b9a03af1b2cc2ff959b2d2649c35e25487d4e751ff1d27252a591",
+          "size": 19922944,
+          "downloadMirrors": [
+            "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part003"
+          ]
+        },
+        {
+          "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part004",
+          "sha256": "70015c8e99cf30ce64dc494be9e890d71c87fd158473a06223d577df3d1cf0eb",
+          "size": 19922944,
+          "downloadMirrors": [
+            "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part004"
+          ]
+        },
+        {
+          "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part005",
+          "sha256": "565fe55dd36a6ed1d6802da0bdf26adf2b90e935e795eef49bcdc8e793d94e9c",
+          "size": 19922944,
+          "downloadMirrors": [
+            "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part005"
+          ]
+        },
+        {
+          "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part006",
+          "sha256": "bc36f9897d902423fbca063693b0d344189db53562aa2b7ea7d7b25834de72d4",
+          "size": 19922944,
+          "downloadMirrors": [
+            "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part006"
+          ]
+        },
+        {
+          "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part007",
+          "sha256": "c33400efea4351046b45163c811f30cb26d12befe2f81fd188733afa538d04f2",
+          "size": 19922944,
+          "downloadMirrors": [
+            "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part007"
+          ]
+        },
+        {
+          "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part008",
+          "sha256": "b36b6e83d519469b74592ad415b7b2ff6331a4a7b2f0da9d72fecc1b33dfabbc",
+          "size": 19922944,
+          "downloadMirrors": [
+            "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part008"
+          ]
+        },
+        {
+          "downloadUrl": "https://cdn.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part009",
+          "sha256": "c09f8c020c5817e3f373c9f60eb7b0e17494d277db870bef8b365b9b8c9d3c08",
+          "size": 3132494,
+          "downloadMirrors": [
+            "https://gcore.jsdelivr.net/gh/anransu983-sketch/ranbox@main/ranbox-next/releases/RanBoxNext-v0.2.3-Chromium-win-x64.zip.part009"
+          ]
+        }
+      ]
+    }
+  }
 }
